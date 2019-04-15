@@ -1,6 +1,6 @@
 ## Dependencies
   - .NET Core 2.0 or higher.
-  - Solidity compiler __v0.4.24__. Download the Solc binary for Linux from [here](https://github.com/ethereum/solidity/releases/tag/v0.4.24). Place the executable `solc-static-linux` in the **Tool** folder.
+  - Solidity compiler __v0.4.24__. Download the Solc binary for Linux from [here](https://github.com/ethereum/solidity/releases/tag/v0.4.24). Place the executable `solc-static-linux` in the **Tool** folder and use command `chmod +x solc-static-linux` to grant execution permission.
   - Corral verifier. Download the Corral sources from [here](https://github.com/boogie-org/corral
 ) and follow the instructions for building Corral on Linux. It has dependencies on [Z3](https://github.com/Z3Prover/z3) SMT solver and [Mono](https://www.mono-project.com).
 
