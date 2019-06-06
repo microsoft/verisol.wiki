@@ -22,7 +22,7 @@ Enter the root directory of the VeriSol repository and run
 ## Run regressions
 Assuming the root directory of the VeriSol repository is `$VeriSolPath` (provide the full and not relative path), run
 
-`dotnet $VeriSolPath/Sources/SolToBoogieTest/bin/Debug/netcoreapp2.2/SolToBoogieTest.dll $VeriSolPath/corral/bin/Debug/corral.exe $VeriSolPath $VeriSolPath/Test`
+`dotnet $VeriSolPath/Sources/SolToBoogieTest/bin/Debug/netcoreapp2.2/SolToBoogieTest.dll $VeriSolPath $VeriSolPath/Test`
 
 All regressions are expected to pass.
 
