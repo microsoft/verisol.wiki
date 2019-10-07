@@ -1,9 +1,5 @@
 In this page, we describe some of the options that are not exercised by default. 
 
-# Install VeriSol
-Follow instructions [INSTALL.md](https://github.com/microsoft/verisol/blob/master/INSTALL.md)
-
-# Run VeriSol
 Assuming *VeriSol.exe* is in your path. Change current directory to **Test\regressions** folder. 
 
 ## Modeling unknown fallback functions as callbacks
