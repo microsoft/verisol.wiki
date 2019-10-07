@@ -12,9 +12,8 @@ VeriSol.exe DAO-demo.sol SimpleDAO /stubModel:callback
 ## Modular arithmetic
 The ERC20 [OpenZeppelin implementation](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/ERC20.sol) optimizes the check for enough balance in *_transfer* through the use of SafeMath.sol. The following example shows a specification that breaks when SafeMath is not used (needs `/useModularArithmetic` flag. 
 ```
-VeriSol.exe ERC20-demo.sol ERC20 /ignoreMethod:approve@ERC20 /ignoreMethod:transferFrom@ERC20 /ignoreMethod:increaseAllowance@ERC20 /ignoreMethod:decreaseAllowance@ERC20 /useModularArithmetic	
+VeriSol.exe ERC20-demo.sol ERC20 /useModularArithmetic	
 ```
-The `ignoreMethod` are needed as VeriSol is unable to rule out some disjointness between a nested mapping and an array. Related to issue [188](https://github.com/microsoft/verisol/issues/188).
 
 ## Scalable counterexample finding for AssetTransfer
 The following example shows that the default bound on the number of transactions considered for finding a specification violation may not suffice, and the bound may need to be increased by supplying `/txBound`. 
