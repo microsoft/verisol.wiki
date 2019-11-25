@@ -16,6 +16,7 @@ The ERC20 [OpenZeppelin implementation](https://github.com/OpenZeppelin/openzepp
 VeriSol.exe ERC20-demo.sol ERC20 /useModularArithmetic	
 ```
 
+Once fixed (comment the line with `// bug` and uncomment the next line), the contract should verify. 
 ## Scalable counterexample finding for AssetTransfer
 The following example shows that the default bound on the number of transactions considered for finding a specification violation may not suffice, and the bound may need to be increased by supplying `/txBound`. 
 ```
