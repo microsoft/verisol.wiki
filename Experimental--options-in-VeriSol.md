@@ -8,6 +8,7 @@ The following example illustrates a specification that is violated in the presen
 ```
 VeriSol.exe DAO-demo.sol SimpleDAO /stubModel:callback
 ```
+Once fixed (comment out the line with `// bug` and uncomment the line with `// fix`), the example shows the use of **Ensures** clause for recursive methods to perform compositional proofs.
 
 ## Modular arithmetic
 The ERC20 [OpenZeppelin implementation](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/token/ERC20/ERC20.sol) optimizes the check for enough balance in *_transfer* through the use of SafeMath.sol. The following example shows a specification (a **contract invariant** that uses *SumMapping* function) that breaks when SafeMath is not used (needs `/useModularArithmetic` flag. 
